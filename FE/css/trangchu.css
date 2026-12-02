@@ -9,3 +9,131 @@
     font-family: "Segoe UI", Arial, sans-serif;
 }
 
+/* Logo và tên trường */
+.dau-trang {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 12px 4%;
+    background: #154569;
+    color: #4bd596;
+}
+
+.dau-trang img {
+    width: clamp(64px, 7vw, 128px);
+    height: auto;
+}
+
+.dau-trang h1 {
+    margin: 0;
+    font-size: clamp(20px, 2.1vw, 40px);
+}
+
+.dau-trang p {
+    margin: 10px 0 0;
+    font-size: clamp(15px, 1.7vw, 32px);
+    font-weight: 300;
+}
+
+/* Menu ngang và tài khoản bên phải */
+.thanh-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 4%;
+    background: #3c5994;
+    color: white;
+}
+
+.thanh-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-transform: uppercase;
+}
+
+.thanh-menu a {
+    color: inherit;
+}
+
+/* 3 cột chính */
+.noi-dung-trang-chu {
+    width: 94%;
+    margin: 0 auto 32px;
+}
+
+.loi-chao {
+    margin: 6px 0 12px;
+    text-align: right;
+}
+
+.ba-cot {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 16px;
+}
+
+.khung {
+    background: white;
+    border: 1px solid #dadada;
+    border-top: 6px solid;
+}
+
+.tin-tuc {
+    border-top-color: #ffd400;
+}
+
+.thong-bao {
+    border-top-color: #d34242;
+}
+
+.khung h2 {
+    margin: 0;
+    padding: 20px;
+    border-bottom: 1px solid #d4dbe2;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+/* Mỗi tin có ảnh bên trái và ngày ở góc dưới bên phải */
+.muc-tin {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    gap: 8px 18px;
+    min-height: 130px;
+    margin: 0 20px;
+    padding: 18px 0 8px;
+    border-bottom: 1px dashed #cfd8e2;
+}
+
+.muc-tin img {
+    grid-row: span 2;
+    width: 100%;
+    height: 76px;
+    object-fit: contain;
+}
+
+.muc-tin h3 {
+    margin: 0;
+    color: #176fb4;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.muc-tin time {
+    align-self: end;
+    text-align: right;
+    font-size: 14px;
+}
+
+@media (max-width: 800px) {
+    .ba-cot {
+        grid-template-columns: 1fr;
+    }
+}
