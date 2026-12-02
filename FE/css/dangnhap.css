@@ -61,10 +61,10 @@ main {
 /* Nội dung hướng dẫn và form đăng nhập */
 .noi-dung {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 0.6fr);
+    grid-template-columns: minmax(0, 500fr) minmax(0, 634fr);
+    gap: 32px;
     align-items: start;
-    gap: 30px;
-    max-width: 1168px;
+    max-width: 1166px;
     margin-top: clamp(48px, 15vh, 110px);
 }
 
@@ -92,6 +92,10 @@ h2 {
     content: "- ";
 }
 
+.huong-dan-su-dung {
+    padding-inline: 16px;
+}
+
 a {
     color: #187ad6;
     text-decoration: none;
@@ -114,6 +118,7 @@ a:hover {
 label {
     display: block;
     margin: 18px 0 8px;
+    font-size: 18px;
 }
 
 form-label:first-child {
@@ -140,14 +145,15 @@ select {
 
 .ghi-chu {
     margin-top: 8px;
-    color: #c82525;
-    font-size: 14px;
+    color: red;
+    font-size: 14.1px;
     font-style: italic;
     line-height: 1,85;
 }
 
 .ghi-chu p {
     margin: 0;
+    margin-top: 4px;
 }
 
 .nhom-nut {
